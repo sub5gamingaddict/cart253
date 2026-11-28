@@ -11,20 +11,27 @@
 let madeline;
 let thelady;
 let rooms = [
-    {bg: "assets/images/tvrooms"},
-    {bg: "assets/images/kitchen"},
-    {bg: "assets/images/upstairs"},
-    {bg: "assets/images/hallway"},
-    {bg: "assets/images/hallwaydoor"},
+    {bg: "assets/images/tvrooms.png"},
+    {bg: "assets/images/kitchen.png"},
+    {bg: "assets/images/upstairs.png"},
+    {bg: "assets/images/hallway.png"},
+    {bg: "assets/images/hallwaydoor.png"},
 
 ]
-//let tvroom;
+let tvroom;
 
 let madelineX = 200;
 let madelineY = 900;
 const speed = 5;
 const vanishDistance = 100;
+const tpDistance = 50
 let ladyVisible = true;
+let currentRoom = 0;
+
+let tp = {
+   x: 950,
+   y: 500,
+}
 
 /**
  * sets up canvas
@@ -53,11 +60,15 @@ function draw(){
         ladyVisible = false
     }
 
-    image(tvroom, 540, 540, 1080, 1080);
+    image(tvroom);
     image(madeline, madelineX, madelineY, 350, 350);
     
     if (ladyVisible) {
         image(thelady, 150, 200, 450, 450);
     }
-
+    
+    const dtp = dist(madelineX, madelineY, tp.x, tp.y);
+    if (dtp < tpDistance) {
+        changeRoom = true
+    }
 }
