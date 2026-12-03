@@ -55,11 +55,6 @@ function draw(){
 
     background(40);
 
-    if (keyIsDown("w")) madelineY -= speed;
-    if (keyIsDown("s")) madelineY += speed;
-    if (keyIsDown("a")) madelineX -= speed;
-    if (keyIsDown("d")) madelineX += speed;
-
     const d = dist(madelineX, madelineY, 150, 200);
     if (d < vanishDistance) {
         ladyVisible = false
@@ -76,4 +71,13 @@ function draw(){
     if (dtp < tpDistance) {
         changeRoom = true
     }
+}
+
+function updateMadeline () {
+
+    if (keyIsDown("w")) madelineY -= speed;
+    if (keyIsDown("s")) madelineY += speed;
+    if (keyIsDown("a")) madelineX -= speed;
+    if (keyIsDown("d")) madelineX += speed;
+
 }
