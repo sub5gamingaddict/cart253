@@ -13,8 +13,14 @@ let madeline = {
     y: 900,
     sheets: {
         down: undefined,
+        up: undefined,
+        left: undefined,
+        right: undefined,
      },
     direction: "down",
+    direction: "up",
+    direction: "left",
+    direction: "right",
     idle: {
         down: undefined,
     },
