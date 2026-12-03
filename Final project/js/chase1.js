@@ -74,5 +74,15 @@ function updateMadeline () {
 }
 
 function drawMadeline () {
-    let sheets
+     let sheets = madeline.sheets[madeline.direction];
+    let idle = madeline.idle[madeline.direction];
+    if (!madeline.moving && isLoaded(idle)) {
+        image(idle, madeline.x, madeline.y, 350, 350);
+    }
+
+    else if (madeline.moving && isLoaded(sheets)) {
+        image(sheets, madeline.x, madeline.y, 350, 350,
+        animation.current * animation.framew, 0, animation.framew, animation.frameh);
+    }
+
 }
