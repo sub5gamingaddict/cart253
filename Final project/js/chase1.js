@@ -90,19 +90,19 @@ function updateMadeline () {
     madeline.y += directionY * speed;
 
     madeline.moving = directionY !== 0 || directionX !== 0;
-    if (madeline.y > 0) {
+    if (directionY > 0) {
          madeline.direction = "down";
      }
 
-    else if (madeline.y < 0) {
+    else if (directionY < 0) {
         madeline.direction = "up";
     }
 
-    else if (madeline.x > 0) {
+    else if (directionX > 0) {
         madeline.direction = "right"
     }
 
-    else if (madeline.x < 0) {
+    else if (directionX < 0) {
         madeline.direction = "left"
     }
 
