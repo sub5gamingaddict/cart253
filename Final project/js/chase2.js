@@ -10,11 +10,11 @@
 
 let madeline;
 let thelady;
-
+let kitchen;
 let madelineX = 540;
 let madelineY = 540;
-let theladyX = 800;
-let theladyY = 800;
+//let theladyX = 800;
+//let theladyY = 800;
 const speed = 5;
 
 /**
@@ -23,6 +23,7 @@ const speed = 5;
 async function setup() {
     createCanvas(1080, 1080)
     imageMode(CENTER)
+    kitchen = await loadImage ("assets/images/kitchen.png");
     madeline = await loadImage ("assets/images/madeline.png");
     thelady = await loadImage ("assets/images/thelady.png");
 
@@ -38,7 +39,8 @@ function draw(){
     if (keyIsDown("a")) madelineX -= speed;
     if (keyIsDown("d")) madelineX += speed;
 
+    image(kitchen, 540, 540, 1080, 1080);
     image(madeline, madelineX, madelineY, 300, 300);
-    image(thelady, theladyX, theladyY, 300, 300);
+    //image(thelady, theladyX, theladyY, 300, 300);
 
 }
