@@ -77,6 +77,9 @@ function updateMadeline () {
     if (keyIsDown("KeyA")) {directionX -= 1;}
     if (keyIsDown("KeyD")) {directionX += 1;}
 
+    madeline.x += directionX * speed;
+    madeline.y += directionY * speed;
+
 
 }
 
