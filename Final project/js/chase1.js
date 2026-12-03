@@ -8,22 +8,24 @@
 
 "use strict";
 
-let madeline;
+let madeline = {
+    x: 200,
+    y: 900,
+    sheets: {
+        down: undefined,
+     },
+    direction: "down",
+    idle: {
+        down: undefined,
+    },
+    moving: false,
+    
+
+};
+
 let thelady;
 let tvroom;
-
-let madelineX = 200;
-let madelineY = 900;
 const speed = 5;
-const vanishDistance = 100;
-const tpDistance = 50
-let ladyVisible = true;
-let currentRoom = 0;
-
-let tp = {
-   x: 950,
-   y: 500,
-}
 
 /**
  * sets up canvas
