@@ -46,7 +46,7 @@ async function setup() {
     imageMode(CENTER)
     tvroom = await loadImage ("assets/images/tvroom.png");
     madeline.sheets.down = await loadImage ("assets/images/sprite.png");
-    madeline.sheets.idle = await loadImage ("assets/images/mad.png");
+    madeline.idle.down = await loadImage ("assets/images/mad.png");
 
 }
 
@@ -84,9 +84,6 @@ function updateMadeline () {
     if (madeline.y > 0) {
          madeline.direction = "down";
      }
-
-
-
 
 
 }
