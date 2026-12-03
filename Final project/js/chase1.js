@@ -55,12 +55,11 @@ function draw(){
 
     background(40);
 
-    const d = dist(madelineX, madelineY, 150, 200);
-    if (d < vanishDistance) {
-        ladyVisible = false
-    }
+    image(tvroom, 540, 540, 1080, 1080);
+    updateMadeline();
+    updateAnimation();
+    drawMadeline();
 
-    image(tvroom);
 
 }
 
