@@ -23,6 +23,9 @@ let madeline = {
     direction: "right",
     idle: {
         down: undefined,
+        up: undefined,
+        left: undefined,
+        right: undefined,
     },
     moving: false,
     
@@ -90,6 +93,7 @@ function updateMadeline () {
     madeline.y += directionY * speed;
 
     madeline.moving = directionY !== 0 || directionX !== 0;
+
     if (directionY > 0) {
          madeline.direction = "down";
      }
