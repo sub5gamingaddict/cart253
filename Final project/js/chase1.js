@@ -74,7 +74,12 @@ function updateMadeline () {
 }
 
 function updateAnimation () {
-    
+    if (!madeline.moving) {
+        animation.current = 0;
+        animation.timer = 0;
+        return;
+    }
+
 }
 
 function drawMadeline () {
