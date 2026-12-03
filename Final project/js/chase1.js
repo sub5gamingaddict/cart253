@@ -45,7 +45,8 @@ async function setup() {
     createCanvas(1080, 1080)
     imageMode(CENTER)
     tvroom = await loadImage ("assets/images/tvroom.png");
-    madeline.sheets.down = await loadImage ("assets/images/sprite.png");
+    madeline.sheets.down = await loadImage ("assets/images/spritedown.png");
+    madeline.sheets.up = await loadImage ("assets/images/spriteup.png")
     madeline.idle.down = await loadImage ("assets/images/mad.png");
 
 }
