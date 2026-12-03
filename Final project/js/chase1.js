@@ -10,14 +10,6 @@
 
 let madeline;
 let thelady;
-let rooms = [
-    {bg: "assets/images/tvrooms.png"},
-    {bg: "assets/images/kitchen.png"},
-    {bg: "assets/images/upstairs.png"},
-    {bg: "assets/images/hallway.png"},
-    {bg: "assets/images/hallwaydoor.png"},
-
-]
 let tvroom;
 
 let madelineX = 200;
