@@ -23,6 +23,17 @@ let madeline = {
 
 };
 
+let animation = {
+
+    frameh: 1080,
+    framew: 1080,
+    frameCount: 4,
+    speed: 10,
+    current:0,
+    timer:0,
+}
+
+
 let thelady;
 let tvroom;
 const speed = 5;
