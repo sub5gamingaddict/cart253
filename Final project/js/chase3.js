@@ -23,6 +23,7 @@ const speed = 5;
 async function setup() {
     createCanvas(1080, 1080)
     imageMode(CENTER)
+    
     madeline = await loadImage ("assets/images/madeline.png");
     thelady = await loadImage ("assets/images/thelady.png");
 
