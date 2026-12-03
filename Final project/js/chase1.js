@@ -63,6 +63,10 @@ function draw(){
 
 }
 
+function isLoaded(img) {
+    return img !== null && img !== undefined && img.width > 1;
+}
+
 function updateMadeline () {
 
     if (keyIsDown("w")) madelineY -= speed;
