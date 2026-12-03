@@ -69,10 +69,14 @@ function isLoaded(img) {
 
 function updateMadeline () {
 
-    if (keyIsDown("w")) madelineY -= speed;
-    if (keyIsDown("s")) madelineY += speed;
-    if (keyIsDown("a")) madelineX -= speed;
-    if (keyIsDown("d")) madelineX += speed;
+    let directionX = 0;
+    let directionY = 0;
+
+     if (keyIsDown("KeyW")) {directionY -= 1;}
+    if (keyIsDown("KeyS")) {directionY += 1;}
+    if (keyIsDown("KeyA")) {directionX -= 1;}
+    if (keyIsDown("KeyD")) {directionX += 1;}
+
 
 }
 
