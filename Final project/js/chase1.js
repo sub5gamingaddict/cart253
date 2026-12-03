@@ -46,7 +46,8 @@ async function setup() {
     imageMode(CENTER)
     tvroom = await loadImage ("assets/images/tvroom.png");
     madeline.sheets.down = await loadImage ("assets/images/spritedown.png");
-    madeline.sheets.up = await loadImage ("assets/images/spriteup.png")
+    madeline.sheets.up = await loadImage ("assets/images/spriteup.png");
+    madeline.sheets.left = await loadImage ("assets/images/spriteleft.png");
     madeline.idle.down = await loadImage ("assets/images/mad.png");
 
 }
