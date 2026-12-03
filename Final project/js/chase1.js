@@ -94,6 +94,18 @@ function updateMadeline () {
          madeline.direction = "down";
      }
 
+    else if (madeline.y < 0) {
+        madeline.direction = "up";
+    }
+
+    else if (madeline.x > 0) {
+        madeline.direction = "right"
+    }
+
+    else if (madeline.x < 0) {
+        madeline.direction = "left"
+    }
+
 
 }
 
