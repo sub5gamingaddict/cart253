@@ -73,6 +73,10 @@ function updateMadeline () {
 
 }
 
+function updateAnimation () {
+    
+}
+
 function drawMadeline () {
      let sheets = madeline.sheets[madeline.direction];
     let idle = madeline.idle[madeline.direction];
