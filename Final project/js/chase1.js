@@ -80,6 +80,12 @@ function updateAnimation () {
         return;
     }
 
+     animation.timer++;
+     if (animation.timer >= animation.speed) {
+        animation.timer = 0;
+        animation.current = (animation.current + 1) % animation.frameCount;
+     }
+
 }
 
 function drawMadeline () {
