@@ -48,6 +48,7 @@ async function setup() {
     madeline.sheets.down = await loadImage ("assets/images/spritedown.png");
     madeline.sheets.up = await loadImage ("assets/images/spriteup.png");
     madeline.sheets.left = await loadImage ("assets/images/spriteleft.png");
+    madeline.sheets.right = await loadImage ("assets/images/spriteright.png")
     madeline.idle.down = await loadImage ("assets/images/mad.png");
 
 }
