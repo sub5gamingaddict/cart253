@@ -9,8 +9,8 @@
 "use strict";
 
 let madeline = {
-    x: 200,
-    y: 900,
+    x: 0,
+    y: 850,
     sheets: {
         down: undefined,
         up: undefined,
