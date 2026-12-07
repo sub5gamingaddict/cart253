@@ -8,13 +8,43 @@
 
 "use strict";
 
-let madeline;
-let thelady;
+let madeline = {
+    x: 200,
+    y: 900,
+    sheets: {
+        down: undefined,
+        up: undefined,
+        left: undefined,
+        right: undefined,
+     },
+    direction: "down",
+    direction: "up",
+    direction: "left",
+    direction: "right",
+    idle: {
+        down: undefined,
+        up: undefined,
+        left: undefined,
+        right: undefined,
+    },
+    moving: false,
+    
 
-let madelineX = 540;
-let madelineY = 540;
-let theladyX = 800;
-let theladyY = 800;
+};
+
+let animation = {
+
+    frameh: 1080,
+    framew: 1080,
+    frameCount: 4,
+    speed: 10,
+    current:0,
+    timer:0,
+}
+
+
+let thelady;
+let hallwaydoor;
 const speed = 5;
 
 /**
@@ -23,8 +53,15 @@ const speed = 5;
 async function setup() {
     createCanvas(1080, 1080)
     imageMode(CENTER)
-    madeline = await loadImage ("assets/images/madeline.png");
-    thelady = await loadImage ("assets/images/thelady.png");
+    hallwaydoor = await loadImage ("assets/images/hallwaydoor.png");
+    madeline.sheets.down = await loadImage ("assets/images/spritedown.png");
+    madeline.sheets.up = await loadImage ("assets/images/spriteup.png");
+    madeline.sheets.left = await loadImage ("assets/images/spriteleft.png");
+    madeline.sheets.right = await loadImage ("assets/images/spriteright.png")
+    madeline.idle.down = await loadImage ("assets/images/mad.png");
+    madeline.idle.up = await loadImage ("assets/images/mad2.png");
+    madeline.idle.left = await loadImage ("assets/images/left2.png");
+    madeline.idle.right = await loadImage ("assets/images/right1.png")
 
 }
 
@@ -33,12 +70,77 @@ function draw(){
 
     background(40);
 
-    if (keyIsDown("w")) madelineY -= speed;
-    if (keyIsDown("s")) madelineY += speed;
-    if (keyIsDown("a")) madelineX -= speed;
-    if (keyIsDown("d")) madelineX += speed;
+    image(hallwaydoor, 540, 540, 1080, 1080);
+    updateMadeline();
+    updateAnimation();
+    drawMadeline();
 
-    image(madeline, madelineX, madelineY, 300, 300);
-    image(thelady, theladyX, theladyY, 300, 300);
+
+}
+
+function isLoaded(img) {
+    return img !== null && img !== undefined && img.width > 1;
+}
+
+function updateMadeline () {
+
+    let directionX = 0;
+    let directionY = 0;
+
+     if (keyIsDown("KeyW")) {directionY -= 1;}
+    if (keyIsDown("KeyS")) {directionY += 1;}
+    if (keyIsDown("KeyA")) {directionX -= 1;}
+    if (keyIsDown("KeyD")) {directionX += 1;}
+
+    madeline.x += directionX * speed;
+    madeline.y += directionY * speed;
+
+    madeline.moving = directionY !== 0 || directionX !== 0;
+
+    if (directionY > 0) {
+         madeline.direction = "down";
+     }
+
+    else if (directionY < 0) {
+        madeline.direction = "up";
+    }
+
+    else if (directionX > 0) {
+        madeline.direction = "right"
+    }
+
+    else if (directionX < 0) {
+        madeline.direction = "left"
+    }
+
+
+}
+
+function updateAnimation () {
+    if (!madeline.moving) {
+        animation.current = 0;
+        animation.timer = 0;
+        return;
+    }
+
+     animation.timer++;
+     if (animation.timer >= animation.speed) {
+        animation.timer = 0;
+        animation.current = (animation.current + 1) % animation.frameCount;
+     }
+
+}
+
+function drawMadeline () {
+     let sheets = madeline.sheets[madeline.direction];
+    let idle = madeline.idle[madeline.direction];
+    if (!madeline.moving && isLoaded(idle)) {
+        image(idle, madeline.x, madeline.y, 350, 350);
+    }
+
+    else if (madeline.moving && isLoaded(sheets)) {
+        image(sheets, madeline.x, madeline.y, 350, 350,
+        animation.current * animation.framew, 0, animation.framew, animation.frameh);
+    }
 
 }
