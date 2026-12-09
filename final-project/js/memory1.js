@@ -49,3 +49,11 @@ function draw(){
 
 }
 
+function showDialogue() {
+  push();
+  fill(255);
+  textSize(18);
+  text(speech[speechIndex], box.x + box.padding, box.y + box.padding, box.width - 2 * box.padding, box.height - 2 * box.padding);
+  pop();
+}
+
