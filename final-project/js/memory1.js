@@ -25,6 +25,8 @@ const speech =[
 
 ];
 
+let i = 0;
+
 let speechIndex = 0;
 
 let box = {
@@ -71,12 +73,4 @@ function mousePressed() {
     if (speechIndex < speech.length - 1) {
         speechIndex++;
     }
-}
-
-function typewriter() {
-      if (i < txt.length) {
-    document.getElementById("txt").innerHTML += txt.charAt(i);
-    i++;
-    setTimeout(typeWriter, speed);
-  }
 }

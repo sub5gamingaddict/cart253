@@ -9,21 +9,35 @@
 "use strict";
 
 const speech =[
-    "oh...well.",
-    "this is unexpected.",
-    "I don't get visitor often let alone someone who has the ability to creep into my memories...",
-    "well, i guess that i can count this as an entertainement of some sort.",
-    "so let's start shall we?",
-    "i was born in a family of successful painters.",
-    "My mom was a well known artist in the scene, and my dad was her manager.",
-    "Wow mom, you drew this?",
-    "That i did. do you think it's pretty?",
-    "very!",
-    "Awww, well i am sure that you'll be able to make things like this in the future, all you need is practice and patience",
-    "my mother was always supportive, she was the light of my world.",
-    "She would always be the one to encourage me and push me to keep going forward, and for that, i am thankful."
-
+    "this is my room.",
+    "pretty cute isn't it?",
+    "looking back at it makes me miss the good days, a sense of nostalgia you may say. the best ideas of mine came from this place.",
+    "me sitting down on the bed, eyes up on the ceiling, in deafening silence.",
+    "but happy memories aren't the only ones that are linked to this place, there are some...unpleasant ones.",
+    "madeline, can I come in?",
+    "i'm worried about you.",
+    "...",
+    "as you can see...I wasn't in the best mental state.",
+    "I tried so hard to win in a competition, I practiced day in night to improve but I lost at the end.",
+    "Listen...Sometimes, things don't go as expected, and that's alright.",
+    "You're trying your best and that's what matters the most.",
+    "...",
+    "Sweetie you-",
+    "I still remember this scene quite well, after hearing what mom said.",
+    "It felt like the chains wrapping around my heart were broken. And when she opened the door...",
+    "I ran to her arms.",
+    "That...was quite the moment i'll tell you that much.",
+    "alright...I think that this is all.",
+    "Quite the story isn't it?",
+    "STAY...",
+    "...oh, you think it was short?",
+    "LIES",
+    "well I mean, my life wasn't that interesting.",
+    "OPEN THE DOOR",
+    "Sorry if I disappointed you",
+    "REVEAL THE TRUTH",
 ];
+
 
 let speechIndex = 0;
 

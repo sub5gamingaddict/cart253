@@ -9,19 +9,20 @@
 "use strict";
 
 const speech =[
-    "oh...well.",
-    "this is unexpected.",
-    "I don't get visitor often let alone someone who has the ability to creep into my memories...",
-    "well, i guess that i can count this as an entertainement of some sort.",
-    "so let's start shall we?",
-    "i was born in a family of successful painters.",
-    "My mom was a well known artist in the scene, and my dad was her manager.",
-    "Wow mom, you drew this?",
-    "That i did. do you think it's pretty?",
-    "very!",
-    "Awww, well i am sure that you'll be able to make things like this in the future, all you need is practice and patience",
-    "my mother was always supportive, she was the light of my world.",
-    "She would always be the one to encourage me and push me to keep going forward, and for that, i am thankful."
+    "This place used to be the workshop that my mother used for all her creations.",
+    "Fortunately, she bought a studio somewhere close to our home which meant that i had this whole place for myself.",
+    "At first, it was quite complicated, since i wasn't used to the professional workflow,",
+    "but the more i painted the more i got used to the new equipement.",
+    "i would be lying if i said that i didn't miss my sketchbooks.",
+    "would you look at that!",
+    "Oh, you're back already?",
+    "what? do you not want to see your mother?",
+    "O-of course not? why would you think that?",
+    "i'm just kidding. hehe",
+    "me and my mother had a great relationship, but i would be lying if i said that i didn't ask for more...attention.",
+    "She was a busy women, sometimes i wouldn't see her for days because of work, she would always call me to check in tho, and that meant alot to me.",
+    "I was worried about her health tho, i mean yeah she loved what she was doing but love and passion aren't enough to dodge health problems.",
+    "but overall, my mother loved me and that's what matters the most.",
 
 ];
 
