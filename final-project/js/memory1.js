@@ -23,7 +23,9 @@ const speech =[
     "my mother was always supportive, she was the light of my world.",
     "She would always be the one to encourage me and push me to keep going forward, and for that, i am thankful."
 
-]
+];
+
+let speechIndex = 0;
 
 /**
  * sets up canvas
