@@ -66,7 +66,7 @@ function Dialogue() {
 }
 
 function mousePressed() {
-    if (speechIndex < speech.lenght - 1) {
+    if (speechIndex < speech.length - 1) {
         speechIndex++;
     }
 }
