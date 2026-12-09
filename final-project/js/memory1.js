@@ -36,6 +36,8 @@ let box = {
   fontSize: 40
 };
 
+let speed = 20;
+
 /**
  * sets up canvas
 */
@@ -69,4 +71,12 @@ function mousePressed() {
     if (speechIndex < speech.length - 1) {
         speechIndex++;
     }
+}
+
+function typewriter() {
+      if (i < txt.length) {
+    document.getElementById("txt").innerHTML += txt.charAt(i);
+    i++;
+    setTimeout(typeWriter, speed);
+  }
 }
