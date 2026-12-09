@@ -28,32 +28,45 @@ const speech =[
 let speechIndex = 0;
 
 let box = {
-  x: 50,
-  y: 300,
-  width: 300,
-  height: 80,
+  x: 2,
+  y: 800,
+  width: 1079,
+  height: 300,
   padding: 20,
-  fontSize: 18
+  fontSize: 40
 };
 
 /**
  * sets up canvas
 */
-async function setup() {
+function setup() {
     createCanvas(1080, 1080);
-    background(0)
 }
 
 
 function draw(){
+    background(0);
+    Dialogue();
 
 }
 
-function showDialogue() {
+function Dialogue() {
+   push();
+  fill(0);
+  stroke(255);
+  strokeWeight(7);
+  rect(box.x, box.y, box.width, box.height);
+  pop();
+
   push();
   fill(255);
-  textSize(18);
+  textSize(40);
   text(speech[speechIndex], box.x + box.padding, box.y + box.padding, box.width - 2 * box.padding, box.height - 2 * box.padding);
   pop();
 }
 
+function mousePressed() {
+    if (speechIndex < speech.lenght - 1) {
+        speechIndex++;
+    }
+}
