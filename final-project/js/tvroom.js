@@ -49,6 +49,13 @@ let tp = {
     height: 125,
 }
 
+let tvhb = {
+    x: 475,
+    y: 0,
+    width: 190,
+    height: 60,
+}
+
 let thelady;
 let tvroom;
 const speed = 5;
@@ -81,6 +88,7 @@ function draw(){
     updateAnimation();
     drawMadeline();
     drawtp();
+    drawtvhb();
 
 
 }
@@ -155,4 +163,9 @@ function drawMadeline () {
 function drawtp() {
     fill(0, 0, 0)
     rect(tp.x, tp.y, tp.width, tp.height);
+}
+
+function drawtvhb() {
+    fill(0, 0, 0)
+    rect(tvhb.x, tvhb.y, tvhb.width, tvhb.height);
 }
