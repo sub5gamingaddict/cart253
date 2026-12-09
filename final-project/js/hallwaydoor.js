@@ -42,6 +42,12 @@ let animation = {
     timer:0,
 }
 
+let doorhb = {
+    x: 870,
+    y: 470,
+    width: 250,
+    height: 280,
+}
 
 let thelady;
 let hallwaydoor;
@@ -74,6 +80,7 @@ function draw(){
     updateMadeline();
     updateAnimation();
     drawMadeline();
+    drawdoorhb();
 
 
 }
@@ -143,4 +150,9 @@ function drawMadeline () {
         animation.current * animation.framew, 0, animation.framew, animation.frameh);
     }
 
+}
+
+function drawdoorhb() {
+    fill(0, 0, 0)
+    rect (doorhb.x, doorhb.y, doorhb.width, doorhb.height)
 }
