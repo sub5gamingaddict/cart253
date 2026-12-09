@@ -27,11 +27,21 @@ const speech =[
 
 let speechIndex = 0;
 
+let box = {
+  x: 50,
+  y: 300,
+  width: 300,
+  height: 80,
+  padding: 20,
+  fontSize: 18
+};
+
 /**
  * sets up canvas
 */
 async function setup() {
-    createCanvas(1080, 1080)
+    createCanvas(1080, 1080);
+    background(0)
 }
 
 
