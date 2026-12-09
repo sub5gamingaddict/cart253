@@ -42,6 +42,12 @@ let animation = {
     timer:0,
 }
 
+let tp = {
+    x: 0,
+    y: 0,
+    width: 350,
+    height: 125,
+}
 
 let thelady;
 let tvroom;
@@ -74,6 +80,7 @@ function draw(){
     updateMadeline();
     updateAnimation();
     drawMadeline();
+    drawtp();
 
 
 }
@@ -143,4 +150,9 @@ function drawMadeline () {
         animation.current * animation.framew, 0, animation.framew, animation.frameh);
     }
 
+}
+
+function drawtp() {
+    fill(0, 0, 0)
+    rect(tp.x, tp.y, tp.width, tp.height);
 }
