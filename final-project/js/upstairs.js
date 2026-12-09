@@ -42,6 +42,12 @@ let animation = {
     timer:0,
 }
 
+let canvashb = {
+    x: 400,
+    y: 300,
+    width: 300,
+    height: 225
+}
 
 let thelady;
 let upstairs;
@@ -74,6 +80,7 @@ function draw(){
     updateMadeline();
     updateAnimation();
     drawMadeline();
+    drawcanvashb()
 
 
 }
@@ -143,4 +150,9 @@ function drawMadeline () {
         animation.current * animation.framew, 0, animation.framew, animation.frameh);
     }
 
+}
+
+function drawcanvashb() {
+    fill(0, 0, 0);
+    rect(canvashb.x, canvashb.y, canvashb.width, canvashb.height)
 }
