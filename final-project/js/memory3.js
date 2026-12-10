@@ -92,6 +92,6 @@ function mousePressed() {
     }
 
      else {
-        window.location.href = "hallwaydoor.html";
+        window.location.href = "theend.html";
     }
 }

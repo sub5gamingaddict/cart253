@@ -24,30 +24,16 @@ async function setup() {
 
 function draw(){
     background(0);
-    warning();
-    message();
-    message2();
+    end();
 }
 
 
 /**
  * sets up a warning text.
 */
-function warning() {
+function end() {
     fill(255);
     textSize(150);
-    text("Warning!", 540, 400);
+    text("The End.", 540, 540);
 
-}
-
-function message() {
-    fill(255);
-    textSize(30);
-    text("This game contains blood, frightening imagery, and a sudden jumpscare with loud sound.", 540, 540 )
-}
-
-function message2() {
-    fill(255);
-    textSize(30);
-    text("Player discretion is advised.", 540, 600 )
 }

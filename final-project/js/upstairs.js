@@ -8,6 +8,7 @@
 
 "use strict";
 
+//variable containing all
 let madeline = {
     x: 1000,
     y: 1000,
@@ -32,6 +33,7 @@ let madeline = {
 
 };
 
+//variable containing all info about the animation.
 let animation = {
 
     frameh: 1080,
@@ -42,6 +44,7 @@ let animation = {
     timer:0,
 }
 
+//variable containing all the info about the canvas hitbox
 let canvashb = {
     x: 400,
     y: 300,
@@ -49,7 +52,6 @@ let canvashb = {
     height: 225
 }
 
-let thelady;
 let upstairs;
 const speed = 5;
 
@@ -151,11 +153,6 @@ function drawMadeline () {
     }
 
 }
-
-// function drawcanvashb() {
-//     fill(0, 0, 0);
-//     rect(canvashb.x, canvashb.y, canvashb.width, canvashb.height)
-// }
 
 
 function isTouchingCanvas() {
