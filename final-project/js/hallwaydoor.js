@@ -80,7 +80,7 @@ function draw(){
     updateMadeline();
     updateAnimation();
     drawMadeline();
-    drawdoorhb();
+    //drawdoorhb();
 
 
 }
@@ -152,7 +152,28 @@ function drawMadeline () {
 
 }
 
-function drawdoorhb() {
-    fill(0, 0, 0)
-    rect (doorhb.x, doorhb.y, doorhb.width, doorhb.height)
+
+function isTouchingDoor() {
+    let halfW = 40;
+    let halfH = 40;
+
+    let left = madeline.x - halfW;
+    let right = madeline.x + halfW;
+    let top = madeline.y - halfH;
+    let bottom = madeline.y + halfH;
+
+    return (
+        right > doorhb.x &&
+        left < doorhb.x + doorhb.width &&
+        bottom > doorhb.y &&
+        top < doorhb.y + doorhb.height
+    )
+
+}
+
+
+function keyPressed() {
+    if ((key === "e" || key === "E") && isTouchingDoor()) {
+        window.location.href = "memory3.html";
+    }
 }

@@ -90,4 +90,8 @@ function mousePressed() {
     if (speechIndex < speeches.length - 1) {
         speechIndex++;
     }
+
+     else {
+        window.location.href = "hallwaydoor.html";
+    }
 }

@@ -80,7 +80,7 @@ function draw(){
     updateMadeline();
     updateAnimation();
     drawMadeline();
-    drawcanvashb()
+    //drawcanvashb()
 
 
 }
@@ -152,7 +152,32 @@ function drawMadeline () {
 
 }
 
-function drawcanvashb() {
-    fill(0, 0, 0);
-    rect(canvashb.x, canvashb.y, canvashb.width, canvashb.height)
+// function drawcanvashb() {
+//     fill(0, 0, 0);
+//     rect(canvashb.x, canvashb.y, canvashb.width, canvashb.height)
+// }
+
+
+function isTouchingCanvas() {
+    let halfW = 40;
+    let halfH = 40;
+
+    let left = madeline.x - halfW;
+    let right = madeline.x + halfW;
+    let top = madeline.y - halfH;
+    let bottom = madeline.y + halfH;
+
+    return (
+        right > canvashb.x &&
+        left < canvashb.x + canvashb.width &&
+        bottom > canvashb.y &&
+        top < canvashb.y + canvashb.height
+    )
+
+}
+
+function keyPressed() {
+    if ((key === "e" || key === "E") && isTouchingCanvas()) {
+        window.location.href = "memory2.html";
+    }
 }
