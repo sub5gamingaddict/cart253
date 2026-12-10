@@ -169,7 +169,7 @@ This website was made with the purpose of showcase my prototyping work in this c
 [Madeline](https://sub5gamingaddict.github.io/cart253/madeline/tvroom.html)
 
 <p align="center">
-  <img src="images/M.png" alt="madeline">
+  <img src="images/M.PNG" alt="madeline">
 </p>
 
 [code](https://github.com/sub5gamingaddict/cart253/tree/main/madeline)
