@@ -1,13 +1,15 @@
 /**
- * Title of Project
- * Author Name
+ * Madeline
+ * Wassim Naim
  * 
- * HOW EMBARRASSING! I HAVE NO DESCRIPTION OF MY PROJECT!
- * PLEASE REMOVE A GRADE FROM MY WORK IF IT'S GRADED!
+ * Uncover the house's secret.
  */
+
 
 "use strict";
 
+//array containing all the text
+//texts that have "italic : true, are italic (which is kind of obvious."
 const speeches =[
     { text: "This place used to be the workshop that my mother used for all her creations."},
     { text: "Fortunately, she bought a studio somewhere close to our home which meant that i had this whole place for myself."},
@@ -26,8 +28,10 @@ const speeches =[
 
 ];
 
+//what part of the speech is displayed
 let speechIndex = 0;
 
+//variable containing all the info of the dialog box
 let box = {
   x: 2,
   y: 800,
@@ -37,14 +41,12 @@ let box = {
   fontSize: 40
 };
 
-/**
- * sets up canvas
-*/
+//creates canvas
 function setup() {
     createCanvas(1080, 1080);
 }
 
-
+//draws the background and calls the dialogue function
 function draw(){
     background(0);
     Dialogue();
@@ -52,6 +54,7 @@ function draw(){
 }
 
 function Dialogue() {
+//draws the dialogue box
    push();
   fill(0);
   stroke(255);
@@ -60,12 +63,17 @@ function Dialogue() {
   pop();
 
   let speech = speeches[speechIndex];
+
+//draws the dialog
   push();
   fill(255);
   textSize(40);
+//if the speech is italic, then display it as such.
   if (speech.italic) {
     textStyle (ITALIC);
 }
+
+//if the speech is not italic, then display it as normal.
 else {
     textStyle (NORMAL);
 }
@@ -74,10 +82,11 @@ else {
 }
 
 function mousePressed() {
+    //if we're not at the end of the dialogue, pressing the mouse advances you to the next line.
     if (speechIndex < speeches.length - 1) {
         speechIndex++;
     }
-
+    //if we are at the end of the dialogue, pressing the mouse redirects to a new scene
      else {
         window.location.href = "hallwaydoor.html";
     }

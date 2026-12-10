@@ -1,14 +1,13 @@
 /**
- * Title of Project
- * Author Name
+ * Madeline
+ * Wassim Naim
  * 
- * HOW EMBARRASSING! I HAVE NO DESCRIPTION OF MY PROJECT!
- * PLEASE REMOVE A GRADE FROM MY WORK IF IT'S GRADED!
+ * Uncover the house's secret.
  */
 
 "use strict";
 
-//variable containing all
+//variable containing all the info about Madeline
 let madeline = {
     x: 1000,
     y: 1000,
@@ -55,12 +54,13 @@ let canvashb = {
 let upstairs;
 const speed = 5;
 
-/**
- * sets up canvas
-*/
+
 async function setup() {
+    //creates canvas
     createCanvas(1080, 1080)
+    //centers the image
     imageMode(CENTER)
+    //loads all sprites and assets
     upstairs = await loadImage ("assets/images/upstairs.png");
     madeline.sheets.down = await loadImage ("assets/images/spritedown.png");
     madeline.sheets.up = await loadImage ("assets/images/spriteup.png");
@@ -75,18 +75,20 @@ async function setup() {
 
 
 function draw(){
-
+    //background color
     background(40);
 
+    //calls background image
     image(upstairs, 540, 540, 1080, 1080);
+    //calls other functions
     updateMadeline();
     updateAnimation();
     drawMadeline();
-    //drawcanvashb()
 
 
 }
 
+//checks wether an image has finished loading
 function isLoaded(img) {
     return img !== null && img !== undefined && img.width > 1;
 }
@@ -96,6 +98,7 @@ function updateMadeline () {
     let directionX = 0;
     let directionY = 0;
 
+    //wasd movement
      if (keyIsDown("KeyW")) {directionY -= 1;}
     if (keyIsDown("KeyS")) {directionY += 1;}
     if (keyIsDown("KeyA")) {directionX -= 1;}
@@ -106,18 +109,22 @@ function updateMadeline () {
 
     madeline.moving = directionY !== 0 || directionX !== 0;
 
+    //if madeline goes down, show down sprite
     if (directionY > 0) {
          madeline.direction = "down";
      }
 
+    //if madeline goes up, show up sprite
     else if (directionY < 0) {
         madeline.direction = "up";
     }
 
+    //if madeline goes to the right, show right sprite
     else if (directionX > 0) {
         madeline.direction = "right"
     }
-
+    
+    //if madeline goes to the left, show left sprite
     else if (directionX < 0) {
         madeline.direction = "left"
     }
@@ -126,12 +133,14 @@ function updateMadeline () {
 }
 
 function updateAnimation () {
+    //if madeline isn't moving, show idle sprite
     if (!madeline.moving) {
         animation.current = 0;
         animation.timer = 0;
         return;
     }
 
+    //cycles through the different sprites
      animation.timer++;
      if (animation.timer >= animation.speed) {
         animation.timer = 0;
@@ -141,20 +150,25 @@ function updateAnimation () {
 }
 
 function drawMadeline () {
+    //madeline sprite sheet variable
      let sheets = madeline.sheets[madeline.direction];
+     //madeline idle sprite variable
     let idle = madeline.idle[madeline.direction];
+    //if madeline isn't moving and idle sprite is loaded, show idle sprite
     if (!madeline.moving && isLoaded(idle)) {
         image(idle, madeline.x, madeline.y, 350, 350);
     }
 
+    //if madeline is moving, and sprite sheet is loaded, show the moving sprites
     else if (madeline.moving && isLoaded(sheets)) {
         image(sheets, madeline.x, madeline.y, 350, 350,
+            //this is what frames the different sprites.
         animation.current * animation.framew, 0, animation.framew, animation.frameh);
     }
 
 }
 
-
+//collision detection
 function isTouchingCanvas() {
     let halfW = 40;
     let halfH = 40;
@@ -174,6 +188,7 @@ function isTouchingCanvas() {
 }
 
 function keyPressed() {
+    //if madeline is touching the canvas, and "e" is pressed, you get redirected to the memory scene.
     if ((key === "e" || key === "E") && isTouchingCanvas()) {
         window.location.href = "memory2.html";
     }
