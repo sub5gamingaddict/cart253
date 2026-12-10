@@ -164,3 +164,12 @@ This website was made with the purpose of showcase my prototyping work in this c
 [code](https://github.com/sub5gamingaddict/cart253/tree/main/prototypes/arrays/soul)
 
 
+## Final Project
+
+[Madeline](https://sub5gamingaddict.github.io/cart253/madeline/tvroom.html)
+
+<p align="center">
+  <img src="images/M.png" alt="madeline">
+</p>
+
+[code](https://github.com/sub5gamingaddict/cart253/tree/main/madeline)
