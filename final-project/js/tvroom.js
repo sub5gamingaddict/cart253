@@ -157,3 +157,21 @@ function drawtvhb() {
     fill(0, 0, 0)
     rect(tvhb.x, tvhb.y, tvhb.width, tvhb.height);
 }
+
+function isTouchingTV() {
+    let halfW = 40;
+    let halfH = 40;
+
+    let left = madeline.x - halfW;
+    let right = madeline.y + halfW;
+    let top = madeline.y - halfH;
+    let bottom = madeline.y + halfH;
+
+    return (
+        right > tvhb.x &&
+        left > tvhb.x + tvhb.width &&
+        bottom > tvhb.y &&
+        top < tvhb.y + tvhb.height
+    )
+
+}
