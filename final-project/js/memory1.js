@@ -8,20 +8,20 @@
 
 "use strict";
 
-const speech =[
-    "oh...well.",
-    "this is unexpected.",
-    "I don't get visitor often let alone someone who has the ability to creep into my memories...",
-    "well, i guess that i can count this as an entertainement of some sort.",
-    "so let's start shall we?",
-    "i was born in a family of successful painters.",
-    "My mom was a well known artist in the scene, and my dad was her manager.",
-    "Wow mom, you drew this?",
-    "That i did. do you think it's pretty?",
-    "very!",
-    "Awww, well i am sure that you'll be able to make things like this in the future, all you need is practice and patience",
-    "my mother was always supportive, she was the light of my world.",
-    "She would always be the one to encourage me and push me to keep going forward, and for that, i am thankful."
+const speeches =[
+    { text: "oh...well."},
+    { text: "this is unexpected."},
+    { text: "I don't get visitor often let alone someone who has the ability to creep into my memories..."},
+    { text: "well, i guess that i can count this as an entertainement of some sort."},
+    { text: "so let's start shall we?"},
+    {text: "i was born in a family of successful painters."},
+    { text: "My mom was a well known artist in the scene, and my dad was her manager."},
+    { text: "Wow mom, you drew this?", italic : true },
+    { text: "That i did. do you think it's pretty?", italic : true },
+    { text: "very!", italic : true},
+    { text: "Awww, well i am sure that you'll be able to make things like this in the future, all you need is practice and patience", italic : true},
+    { text: "my mother was always supportive, she was the light of my world."},
+    { text: "She would always be the one to encourage me and push me to keep going forward, and for that, i am thankful."}
 
 ];
 
@@ -62,15 +62,24 @@ function Dialogue() {
   rect(box.x, box.y, box.width, box.height);
   pop();
 
+  let speech = speeches[speechIndex];
   push();
   fill(255);
   textSize(40);
-  text(speech[speechIndex], box.x + box.padding, box.y + box.padding, box.width - 2 * box.padding, box.height - 2 * box.padding);
+
+  if (speech.italic) {
+    textStyle (ITALIC);
+}
+else {
+    textStyle (NORMAL);
+}
+
+  text(speech.text, box.x + box.padding, box.y + box.padding, box.width - 2 * box.padding, box.height - 2 * box.padding);
   pop();
 }
 
 function mousePressed() {
-    if (speechIndex < speech.length - 1) {
+    if (speechIndex < speeches.length - 1) {
         speechIndex++;
     }
 }

@@ -42,12 +42,6 @@ let animation = {
     timer:0,
 }
 
-let tp = {
-    x: 0,
-    y: 0,
-    width: 350,
-    height: 125,
-}
 
 let tvhb = {
     x: 475,
@@ -157,12 +151,6 @@ function drawMadeline () {
         image(sheets, madeline.x, madeline.y, 350, 350,
         animation.current * animation.framew, 0, animation.framew, animation.frameh);
     }
-
-}
-
-function drawtp() {
-    fill(0, 0, 0)
-    rect(tp.x, tp.y, tp.width, tp.height);
 }
 
 function drawtvhb() {

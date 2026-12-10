@@ -8,34 +8,34 @@
 
 "use strict";
 
-const speech =[
-    "this is my room.",
-    "pretty cute isn't it?",
-    "looking back at it makes me miss the good days, a sense of nostalgia you may say. the best ideas of mine came from this place.",
-    "me sitting down on the bed, eyes up on the ceiling, in deafening silence.",
-    "but happy memories aren't the only ones that are linked to this place, there are some...unpleasant ones.",
-    "madeline, can I come in?",
-    "i'm worried about you.",
-    "...",
-    "as you can see...I wasn't in the best mental state.",
-    "I tried so hard to win in a competition, I practiced day in night to improve but I lost at the end.",
-    "Listen...Sometimes, things don't go as expected, and that's alright.",
-    "You're trying your best and that's what matters the most.",
-    "...",
-    "Sweetie you-",
-    "I still remember this scene quite well, after hearing what mom said.",
-    "It felt like the chains wrapping around my heart were broken. And when she opened the door...",
-    "I ran to her arms.",
-    "That...was quite the moment i'll tell you that much.",
-    "alright...I think that this is all.",
-    "Quite the story isn't it?",
-    "STAY...",
-    "...oh, you think it was short?",
-    "LIES",
-    "well I mean, my life wasn't that interesting.",
-    "OPEN THE DOOR",
-    "Sorry if I disappointed you",
-    "REVEAL THE TRUTH",
+const speeches =[
+    { text: "this is my room."},
+    { text: "pretty cute isn't it?"},
+    { text: "looking back at it makes me miss the good days, a sense of nostalgia you may say. the best ideas of mine came from this place."},
+    { text: "me sitting down on the bed, eyes up on the ceiling, in deafening silence."},
+    { text: "but happy memories aren't the only ones that are linked to this place, there are some...unpleasant ones."},
+    { text: "madeline, can I come in?", italic : true},
+    { text: "i'm worried about you.", italic : true},
+    { text: "...", italic : true},
+    { text: "as you can see...I wasn't in the best mental state."},
+    { text: "I tried so hard to win in a competition, I practiced day in night to improve but I lost at the end."},
+    { text: "Listen...Sometimes, things don't go as expected, and that's alright.", italic : true},
+    { text: "You're trying your best and that's what matters the most.", italic : true},
+    { text: "...", italic : true},
+    { text: "Sweetie you-", italic: true},
+    { text: "I still remember this scene quite well, after hearing what mom said."},
+    { text:"It felt like the chains wrapping around my heart were broken. And when she opened the door..."},
+    { text:"I ran to her arms."},
+    { text:"That...was quite the moment i'll tell you that much."},
+    { text:"alright...I think that this is all."},
+    { text:"Quite the story isn't it?"},
+    { text:"STAY..."},
+    { text:"...oh, you think it was short?"},
+    { text:"LIES"},
+    { text:"well I mean, my life wasn't that interesting."},
+    { text:"OPEN THE DOOR"},
+    { text:"Sorry if I disappointed you"},
+    { text:"REVEAL THE TRUTH"},
 ];
 
 
@@ -72,15 +72,22 @@ function Dialogue() {
   rect(box.x, box.y, box.width, box.height);
   pop();
 
+  let speech = speeches[speechIndex];
   push();
   fill(255);
   textSize(40);
-  text(speech[speechIndex], box.x + box.padding, box.y + box.padding, box.width - 2 * box.padding, box.height - 2 * box.padding);
+  if (speech.italic) {
+    textStyle (ITALIC);
+}
+else {
+    textStyle (NORMAL);
+}
+  text(speech.text, box.x + box.padding, box.y + box.padding, box.width - 2 * box.padding, box.height - 2 * box.padding);
   pop();
 }
 
 function mousePressed() {
-    if (speechIndex < speech.length - 1) {
+    if (speechIndex < speeches.length - 1) {
         speechIndex++;
     }
 }
