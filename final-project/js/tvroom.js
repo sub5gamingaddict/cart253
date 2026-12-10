@@ -81,8 +81,7 @@ function draw(){
     updateMadeline();
     updateAnimation();
     drawMadeline();
-    drawtp();
-    drawtvhb();
+    // drawtvhb();
 
 
 }
@@ -153,25 +152,31 @@ function drawMadeline () {
     }
 }
 
-function drawtvhb() {
-    fill(0, 0, 0)
-    rect(tvhb.x, tvhb.y, tvhb.width, tvhb.height);
-}
+// function drawtvhb() {
+//     fill(0, 0, 0)
+//     rect(tvhb.x, tvhb.y, tvhb.width, tvhb.height);
+// }
 
 function isTouchingTV() {
     let halfW = 40;
     let halfH = 40;
 
     let left = madeline.x - halfW;
-    let right = madeline.y + halfW;
+    let right = madeline.x + halfW;
     let top = madeline.y - halfH;
     let bottom = madeline.y + halfH;
 
     return (
         right > tvhb.x &&
-        left > tvhb.x + tvhb.width &&
+        left < tvhb.x + tvhb.width &&
         bottom > tvhb.y &&
         top < tvhb.y + tvhb.height
     )
 
+}
+
+function keyPressed() {
+    if ((key === "e" || key === "E") && isTouchingTV()) {
+        window.location.href = "memory1.html";
+    }
 }
