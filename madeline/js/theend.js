@@ -8,15 +8,11 @@
 
 "use strict";
 
-let myFont;
-
 /**
  * sets up canvas
 */
 async function setup() {
     createCanvas(1080, 1080)
-    myFont = await loadFont("fonts/baltime.ttf")
-    textFont(myFont);
     textAlign(CENTER, CENTER)
 
 }
