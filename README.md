@@ -175,4 +175,4 @@ This website was made with the purpose of showcase my prototyping work in this c
 [code](https://github.com/sub5gamingaddict/cart253/tree/main/madeline)
 
 ## final prototype journal
-[Click me!](finaljournal.md)
+[Click me!](https://github.com/sub5gamingaddict/cart253/blob/main/madeline/finaljournal.md)  
