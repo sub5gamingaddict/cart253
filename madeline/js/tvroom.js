@@ -87,6 +87,7 @@ function draw(){
     updateMadeline();
     updateAnimation();
     drawMadeline();
+    pressE();
 
 
 }
@@ -194,4 +195,17 @@ function keyPressed() {
     if ((key === "e" || key === "E") && isTouchingTV()) {
         window.location.href = "memory1.html";
     }
+}
+
+function pressE() {
+    if (isTouchingTV()) {
+        textE();
+    }
+}
+
+function textE() {
+    fill(0);
+    textSize(30);
+    text("Press E", 800, 50);
+
 }
