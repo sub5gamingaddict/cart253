@@ -84,6 +84,7 @@ function draw(){
     updateMadeline();
     updateAnimation();
     drawMadeline();
+    pressE();
 
 
 }
@@ -192,4 +193,17 @@ function keyPressed() {
     if ((key === "e" || key === "E") && isTouchingCanvas()) {
         window.location.href = "memory2.html";
     }
+}
+
+function pressE() {
+    if (isTouchingCanvas()) {
+        textE();
+    }
+}
+
+function textE() {
+    fill(0);
+    textSize(50);
+    text("Press E", 450, 100);
+
 }

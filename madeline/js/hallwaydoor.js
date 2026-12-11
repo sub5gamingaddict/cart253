@@ -87,6 +87,7 @@ function draw(){
     updateMadeline();
     updateAnimation();
     drawMadeline();
+    pressE();
 
 
 }
@@ -195,4 +196,17 @@ function keyPressed() {
     if ((key === "e" || key === "E") && isTouchingDoor()) {
         window.location.href = "memory3.html";
     }
+}
+
+function pressE() {
+    if (isTouchingDoor()) {
+        textE();
+    }
+}
+
+function textE() {
+    fill(0);
+    textSize(30);
+    text("Press E", 950, 350);
+
 }
